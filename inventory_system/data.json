@@ -1,0 +1,15 @@
+[
+    {
+        "product_id": "101",
+        "name": "قلم",
+        "price": 15.0,
+        "quantity": 50
+    },
+    {
+        "product_id": "102",
+        "name": "كتاب إلكتروني",
+        "price": 45.0,
+        "quantity": 0,
+        "download_link": "https://example.com/book.pdf"
+    }
+]
